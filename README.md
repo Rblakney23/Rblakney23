@@ -2,6 +2,9 @@
 
 <h2>👨‍💻 Cyber Security/I.T Projects:</h2>
 
+- <b>IAM</b>
+  - [Automated Joiner-Mover-Leaver (JML) Lifecycle in Microsoft Entra ID](https://github.com/Rblakney23/acme-jml-entra)
+
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/Rblakney23/ActiveDirectoryLab)
   - [Network Security Groups and Inspecting Network Protocols](https://github.com/Rblakney23/Network-Security-Groups---Inspecting-traffic-between-VMs)
