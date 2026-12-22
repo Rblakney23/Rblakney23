@@ -26,10 +26,6 @@
 [youtube]: https://www.youtube.com/c/joshmadakor
 [instagram]: https://www.instagram.com/joshmadakor/
 [linkedin]: https://linkedin.com/in/joshmadakor
-
-
-<img width="1344" height="641" alt="phase2-dynamic-groups" src="https://github.com/user-attachments/assets/e20d6931-8020-4b6c-804c-d6d95df30737" />
-
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
