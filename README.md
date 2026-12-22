@@ -27,6 +27,10 @@
 [instagram]: https://www.instagram.com/joshmadakor/
 [linkedin]: https://linkedin.com/in/joshmadakor
 
+
+
+
+![testlabpic](/Users/rance/Desktop/IAM/acme-jml-entra/screenshots/phase2-dynamic-groups.png)
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
